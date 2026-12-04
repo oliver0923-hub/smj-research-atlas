@@ -1,6 +1,6 @@
 {
   "schema_version": "4.0.0",
-  "generated_at": "2026-12-04T15:20:59.838532+00:00",
+  "generated_at": "2026-12-04T22:44:32.268066+00:00",
   "state": "cycle_complete",
   "cycle_id": "cycle:2026-11-08T03:37:57.874768+00:00",
   "doi_total": 3957,
@@ -18,8 +18,9 @@
   "parsed_papers": 33,
   "source_states": {
     "policy_blocked": 2373,
-    "permanent_failure_for_url": 146,
-    "extraction_partial": 35
+    "permanent_failure_for_url": 144,
+    "extraction_partial": 35,
+    "transient_failure": 2
   },
   "failure_classes": {
     "http_403_access_denied_not_assumed_paywall": 2287,
@@ -31,7 +32,7 @@
     "ssrf_unsafe_url": 23,
     "robots_unavailable_http_403": 14,
     "robots_disallowed": 8,
-    "parse_or_extraction_failure:RemoteProtocolError": 2,
+    "ConnectTimeout": 2,
     "http_401_access_denied_not_assumed_paywall": 1,
     "http_405_unexpected_response": 1
   },
@@ -41,7 +42,7 @@
   "discovery_scope": "OpenAlex indexed OA accepted/published locations and prior lawful receipts; not the entire internet",
   "snapshot_doi_fingerprint": "3e8fe670cdf7e95ec60398a9faff80b2f82b55918c9e10390483d8bd148b643f",
   "next_continuation": "cron every 3 hours while running; completed rounds enter low-frequency discovery monitoring",
-  "run_id": "47363591022",
+  "run_id": "47440649442",
   "parser_version": "article-document-4.0",
   "extractor_version": "research-fields-4.1-theory-source"
 }
