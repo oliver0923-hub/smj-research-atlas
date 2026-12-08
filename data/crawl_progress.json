@@ -1,6 +1,6 @@
 {
   "schema_version": "4.0.0",
-  "generated_at": "2026-12-08T11:18:40.281088+00:00",
+  "generated_at": "2026-12-08T11:19:22.001472+00:00",
   "state": "running",
   "cycle_id": "cycle:2026-11-08T03:37:57.874768+00:00",
   "doi_total": 3957,
@@ -8,9 +8,9 @@
   "discovery_unvisited": 0,
   "with_oa_candidates": 1046,
   "no_oa_found_yet": 2911,
-  "source_candidates": 2556,
+  "source_candidates": 2557,
   "source_attempted_this_cycle": 2556,
-  "source_unvisited": 0,
+  "source_unvisited": 1,
   "sources_with_http_attempt": 2531,
   "papers_with_http_200_body": 125,
   "sources_with_http_200_body": 167,
@@ -19,7 +19,8 @@
   "source_states": {
     "policy_blocked": 2374,
     "permanent_failure_for_url": 146,
-    "extraction_partial": 36
+    "extraction_partial": 36,
+    "fetch_pending": 1
   },
   "failure_classes": {
     "http_403_access_denied_not_assumed_paywall": 2287,
@@ -35,7 +36,7 @@
     "http_405_unexpected_response": 1
   },
   "retry_waiting": 2447,
-  "round_complete": true,
+  "round_complete": false,
   "completion_definition": "Every indexed DOI has a provider discovery receipt; every OA URL in this snapshot has a traceable attempt or policy reason",
   "discovery_scope": "OpenAlex indexed OA accepted/published locations and prior lawful receipts; not the entire internet",
   "snapshot_doi_fingerprint": "3e8fe670cdf7e95ec60398a9faff80b2f82b55918c9e10390483d8bd148b643f",
