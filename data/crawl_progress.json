@@ -1,6 +1,6 @@
 {
   "schema_version": "4.0.0",
-  "generated_at": "2026-12-17T22:28:24.785789+00:00",
+  "generated_at": "2026-12-18T05:54:04.231322+00:00",
   "state": "cycle_complete",
   "cycle_id": "cycle:2026-11-08T03:37:57.874768+00:00",
   "doi_total": 3961,
@@ -40,7 +40,7 @@
   "discovery_scope": "OpenAlex indexed OA accepted/published locations and prior lawful receipts; not the entire internet",
   "snapshot_doi_fingerprint": "a6c946e48d8ffd8dfc73d21ddb93028e0fe448559cbe4e8a455ce69a309fdc00",
   "next_continuation": "cron every 3 hours while running; completed rounds enter low-frequency discovery monitoring",
-  "run_id": "50172913352",
+  "run_id": "50235581139",
   "parser_version": "article-document-4.0",
   "extractor_version": "research-fields-4.1-theory-source"
 }
