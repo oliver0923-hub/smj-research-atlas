@@ -1,7 +1,7 @@
 {
   "schema_version": "4.0.0",
-  "generated_at": "2026-12-20T09:48:08.711477+00:00",
-  "state": "cycle_complete",
+  "generated_at": "2026-12-20T12:52:24.983489+00:00",
+  "state": "running",
   "cycle_id": "cycle:2026-11-08T03:37:57.874768+00:00",
   "doi_total": 3962,
   "discovered": 3962,
@@ -12,15 +12,14 @@
   "source_attempted_this_cycle": 2638,
   "source_unvisited": 0,
   "sources_with_http_attempt": 2610,
-  "papers_with_http_200_body": 130,
-  "sources_with_http_200_body": 184,
+  "papers_with_http_200_body": 131,
+  "sources_with_http_200_body": 185,
   "papers_attempted_this_cycle": 1052,
-  "parsed_papers": 41,
+  "parsed_papers": 42,
   "source_states": {
-    "policy_blocked": 2435,
-    "permanent_failure_for_url": 155,
-    "extraction_partial": 45,
-    "transient_failure": 3
+    "policy_blocked": 2436,
+    "permanent_failure_for_url": 156,
+    "extraction_partial": 46
   },
   "failure_classes": {
     "http_403_access_denied_not_assumed_paywall": 2327,
@@ -30,18 +29,18 @@
     "not_article_document": 129,
     "ssrf_unsafe_url": 27,
     "robots_unavailable_http_403": 30,
-    "robots_disallowed": 10,
+    "robots_disallowed": 11,
     "parse_or_extraction_failure:RemoteProtocolError": 4,
     "http_401_access_denied_not_assumed_paywall": 1,
-    "ConnectTimeout": 3
+    "parse_or_extraction_failure:PolicyError": 1
   },
-  "retry_waiting": 2517,
+  "retry_waiting": 2516,
   "round_complete": true,
   "completion_definition": "Every indexed DOI has a provider discovery receipt; every OA URL in this snapshot has a traceable attempt or policy reason",
   "discovery_scope": "OpenAlex indexed OA accepted/published locations and prior lawful receipts; not the entire internet",
   "snapshot_doi_fingerprint": "8cb4de448a10b438a6be37f139c055872cd93e0dd6e22b0058b3ebdce7e1aeff",
   "next_continuation": "cron every 3 hours while running; completed rounds enter low-frequency discovery monitoring",
-  "run_id": "50609312756",
+  "run_id": "50627444371",
   "parser_version": "article-document-4.0",
   "extractor_version": "research-fields-4.1-theory-source"
 }
