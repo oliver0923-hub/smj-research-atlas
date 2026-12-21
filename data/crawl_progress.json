@@ -1,7 +1,7 @@
 {
   "schema_version": "4.0.0",
-  "generated_at": "2026-12-21T11:13:53.507867+00:00",
-  "state": "running",
+  "generated_at": "2026-12-21T11:14:02.964330+00:00",
+  "state": "cycle_complete",
   "cycle_id": "cycle:2026-11-08T03:37:57.874768+00:00",
   "doi_total": 3962,
   "discovered": 3962,
@@ -11,7 +11,7 @@
   "source_candidates": 2638,
   "source_attempted_this_cycle": 2638,
   "source_unvisited": 0,
-  "sources_with_http_attempt": 2610,
+  "sources_with_http_attempt": 2611,
   "papers_with_http_200_body": 131,
   "sources_with_http_200_body": 185,
   "papers_attempted_this_cycle": 1052,
