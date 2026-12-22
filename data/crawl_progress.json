@@ -1,7 +1,7 @@
 {
   "schema_version": "4.0.0",
-  "generated_at": "2026-12-22T19:38:52.732341+00:00",
-  "state": "running",
+  "generated_at": "2026-12-22T19:39:02.101340+00:00",
+  "state": "cycle_complete",
   "cycle_id": "cycle:2026-11-08T03:37:57.874768+00:00",
   "doi_total": 3962,
   "discovered": 3962,
@@ -17,8 +17,8 @@
   "papers_attempted_this_cycle": 1052,
   "parsed_papers": 42,
   "source_states": {
-    "policy_blocked": 2445,
-    "permanent_failure_for_url": 147,
+    "policy_blocked": 2446,
+    "permanent_failure_for_url": 146,
     "extraction_partial": 46
   },
   "failure_classes": {
@@ -26,9 +26,9 @@
     "metadata_landing_not_fulltext": 9,
     "ssrf_blocked": 40,
     "http_404": 13,
-    "not_article_document": 120,
+    "not_article_document": 119,
     "ssrf_unsafe_url": 27,
-    "robots_unavailable_http_403": 39,
+    "robots_unavailable_http_403": 40,
     "robots_disallowed": 11,
     "parse_or_extraction_failure:RemoteProtocolError": 4,
     "http_401_access_denied_not_assumed_paywall": 1,
