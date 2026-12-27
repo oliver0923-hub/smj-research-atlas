@@ -1,7 +1,7 @@
 {
   "schema_version": "4.0.0",
-  "generated_at": "2026-12-27T10:46:32.738365+00:00",
-  "state": "running",
+  "generated_at": "2026-12-27T13:57:50.866119+00:00",
+  "state": "cycle_complete",
   "cycle_id": "cycle:2026-11-08T03:37:57.874768+00:00",
   "doi_total": 3963,
   "discovered": 3963,
@@ -9,23 +9,22 @@
   "with_oa_candidates": 1055,
   "no_oa_found_yet": 2908,
   "source_candidates": 2646,
-  "source_attempted_this_cycle": 2645,
-  "source_unvisited": 1,
-  "sources_with_http_attempt": 2617,
+  "source_attempted_this_cycle": 2646,
+  "source_unvisited": 0,
+  "sources_with_http_attempt": 2618,
   "papers_with_http_200_body": 133,
-  "sources_with_http_200_body": 188,
+  "sources_with_http_200_body": 189,
   "papers_attempted_this_cycle": 1055,
   "parsed_papers": 44,
   "source_states": {
     "policy_blocked": 2456,
     "extraction_partial": 48,
-    "permanent_failure_for_url": 141,
-    "fetch_pending": 1
+    "permanent_failure_for_url": 142
   },
   "failure_classes": {
     "http_403_access_denied_not_assumed_paywall": 2329,
     "ssrf_unsafe_url": 28,
-    "not_article_document": 114,
+    "not_article_document": 115,
     "metadata_landing_not_fulltext": 9,
     "robots_unavailable_http_403": 47,
     "ssrf_blocked": 40,
@@ -35,13 +34,13 @@
     "http_401_access_denied_not_assumed_paywall": 1,
     "parse_or_extraction_failure:PolicyError": 1
   },
-  "retry_waiting": 2520,
-  "round_complete": false,
+  "retry_waiting": 2521,
+  "round_complete": true,
   "completion_definition": "Every indexed DOI has a provider discovery receipt; every OA URL in this snapshot has a traceable attempt or policy reason",
   "discovery_scope": "OpenAlex indexed OA accepted/published locations and prior lawful receipts; not the entire internet",
   "snapshot_doi_fingerprint": "ba6a3d624d41e86951deaad4f7fe3c99a189980c1ae611ab76825943f2ca6989",
   "next_continuation": "cron every 3 hours while running; completed rounds enter low-frequency discovery monitoring",
-  "run_id": "52096747910",
+  "run_id": "52118963587",
   "parser_version": "article-document-4.0",
   "extractor_version": "research-fields-4.1-theory-source"
 }
